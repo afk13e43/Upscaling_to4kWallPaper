@@ -1,0 +1,25 @@
+# === 大型資料 / 輸出（不上傳）===
+source/
+output_4k/
+output_4k_atd/
+ARKNIGHT/
+ARKNIGHT_4k/
+ARKNIGHT_not16_9/
+*.zip
+
+# === 模型權重（請依 README 自行下載）===
+models_pth/
+*.pth
+
+# === 第三方程式碼（請依 README clone）===
+atd_repo/
+
+# === Python ===
+__pycache__/
+*.pyc
+
+# === 暫存腳本（底線開頭）===
+_*.py
+
+# === 但保留 samples/ ===
+!samples/

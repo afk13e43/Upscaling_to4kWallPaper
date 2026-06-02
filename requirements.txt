@@ -1,0 +1,11 @@
+# PyTorch 請用對應 CUDA 的版本安裝，例如：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+
+spandrel>=0.4
+timm
+einops
+pillow
+numpy
+tqdm
